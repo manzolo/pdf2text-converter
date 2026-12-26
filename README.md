@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Superseded by [local-ai-core](https://github.com/manzolo/local-ai-core).**
+> local-ai-core turns PDFs (scanned ones too), images and Office files into Markdown with Docling, behind one
+> API and a web UI. This repository stays here to be read, but new work happens there.
+
 # PDF2Text Converter
 
 AI-powered PDF text extraction with support for large files, built with Docker, FastAPI, and modern web technologies.
